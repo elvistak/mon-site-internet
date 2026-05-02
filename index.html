@@ -1,0 +1,234 @@
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elvis_Code — Web Developer</title>
+  <link rel="icon" type="image/png" href="./assets/e.png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <nav>
+    <div class="nav-logo"><span>&lt;E/&gt;</span> Elvis_Code</div>
+    
+    <ul class="nav-links" id="nav-menu">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#processus">Processus</a></li>
+      <li><a href="#realisations">Réalisations</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+        <button id="theme-toggle" class="theme-btn">
+            <i class="fas fa-moon"></i>
+        </button>
+        <div class="nav-socials desktop-only">
+            <a href="https://www.facebook.com/photo.php?fbid=374670694960804&set=a.103732082054668&type=3&mibextid=rS40aB7S9Ucbxw6v" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.linkedin.com/in/elvis-tene-7a5674385?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <a href="https://wa.me/237676758023?text=Bonjour%20Elvis%20!%20Je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20services%20web%20%F0%9F%99%8F" target="_blank" class="nav-cta">Me Contacter</a>
+        <div class="burger" id="burger">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">🟢 Disponible</div>
+        <h1>Je crée des<br><span class="line2">WEBSITES</span><br><span class="line3">qui boostent</span><br>votre business.</h1>
+        <p class="hero-desc">Développeur web à Bafoussam. Je transforme vos idées en solutions numériques performantes.</p>
+        <div class="hero-actions">
+          <a href="#realisations" class="btn-primary">Voir mes projets</a>
+          <a href="#services" class="btn-secondary">Services →</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+          <img src="./assets/ut.png" alt="Elvis Code" class="logo-image">
+      </div>
+    </div>
+  </section>
+
+  <div class="stats-strip">
+    <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Satisfaction</div></div>
+    <div class="stat"><div class="stat-num">Fast</div><div class="stat-label">Réponses</div></div>
+    <div class="stat"><div class="stat-num">3-in-1</div><div class="stat-label">Design & Dev</div></div>
+  </div>
+
+  <section id="services">
+    <div class="section-header">
+      <div class="section-tag">Expertise</div>
+      <h2 class="section-title">Mes <span>Services</span></h2>
+    </div>
+    <div style="display:flex; flex-wrap:wrap; gap:15px; justify-content:center; padding:20px;">
+      <div style="background:#1a1a2e; color:white; border-radius:12px; padding:20px; width:150px; text-align:center; border:1px solid #444;">
+        <div style="font-size:30px;">🎨</div>
+        <h3 style="font-size:14px; margin:8px 0 5px;">Design</h3>
+        <p style="font-size:11px; color:#aaa; margin:0;">Interfaces modernes et uniques.</p>
+      </div>
+      <div style="background:#1a1a2e; color:white; border-radius:12px; padding:20px; width:150px; text-align:center; border:1px solid #444;">
+        <div style="font-size:30px;">📱</div>
+        <h3 style="font-size:14px; margin:8px 0 5px;">Responsive</h3>
+        <p style="font-size:11px; color:#aaa; margin:0;">Adapté à tous les écrans.</p>
+      </div>
+      <div style="background:#1a1a2e; color:white; border-radius:12px; padding:20px; width:150px; text-align:center; border:1px solid #444;">
+        <div style="font-size:30px;">🛒</div>
+        <h3 style="font-size:14px; margin:8px 0 5px;">E-Commerce</h3>
+        <p style="font-size:11px; color:#aaa; margin:0;">Boutiques en ligne complètes.</p>
+      </div>
+      <div style="background:#1a1a2e; color:white; border-radius:12px; padding:20px; width:150px; text-align:center; border:1px solid #444;">
+        <div style="font-size:30px;">⚡</div>
+        <h3 style="font-size:14px; margin:8px 0 5px;">Vitesse</h3>
+        <p style="font-size:11px; color:#aaa; margin:0;">Optimisation des performances.</p>
+      </div>
+      <div style="background:#1a1a2e; color:white; border-radius:12px; padding:20px; width:150px; text-align:center; border:1px solid #444;">
+        <div style="font-size:30px;">🔧</div>
+        <h3 style="font-size:14px; margin:8px 0 5px;">Maintenance</h3>
+        <p style="font-size:11px; color:#aaa; margin:0;">Support technique 7j/7.</p>
+      </div>
+      <div style="background:#1a1a2e; color:white; border-radius:12px; padding:20px; width:150px; text-align:center; border:1px solid #444;">
+        <div style="font-size:30px;">🚀</div>
+        <h3 style="font-size:14px; margin:8px 0 5px;">SEO</h3>
+        <p style="font-size:11px; color:#aaa; margin:0;">Visibilité sur Google.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="processus">
+    <div class="section-header">
+      <div class="section-tag">Ma Méthode</div>
+      <h2 class="section-title">Mon <span>Processus</span></h2>
+    </div>
+    <div class="process-steps">
+      <div class="step"><div class="step-number">01</div><h3>Analyse</h3><p>On discute de vos besoins et objectifs.</p></div>
+      <div class="step"><div class="step-number">02</div><h3>Design</h3><p>Création d'une maquette sur mesure.</p></div>
+      <div class="step"><div class="step-number">03</div><h3>Dév</h3><p>Codage propre et optimisation SEO.</p></div>
+      <div class="step"><div class="step-number">04</div><h3>Lancement</h3><p>Mise en ligne et suivi technique.</p></div>
+    </div>
+  </section>
+
+  <section id="realisations">
+    <div class="section-header">
+      <div class="section-tag">Portfolio</div>
+      <h2 class="section-title">Mes <span>Réalisations</span></h2>
+    </div>
+    <div class="achievements-grid">
+      <div class="achievement-card">
+        <div class="achievement-image"><img src="./assets/cap1.png" alt="Projet 1"></div>
+        <div class="achievement-content"><h3>schoolGest</h3><p>Gestion d'une école primaire.</p></div>
+      </div>
+      <div class="achievement-card">
+        <div class="achievement-image"><img src="./assets/cap2.png" alt="Projet 2"></div>
+        <div class="achievement-content"><h3>Realestate</h3><p>Site Immobilier.</p></div>
+      </div>
+      <div class="achievement-card">
+        <div class="achievement-image"><img src="./assets/cap3.png" alt="Projet 3"></div>
+        <div class="achievement-content"><h3>Dépense</h3><p>Gestion des dépense.</p></div>
+      </div>
+      <div class="achievement-card">
+        <div class="achievement-image"><img src="./assets/j.png" alt="Projet 4"></div>
+        <div class="achievement-content"><h3>flowgrid</h3><p>création de tâches, le partage de fichiers et la discussion en temps réel..</p></div>
+      </div>
+      <div class="achievement-card">
+        <div class="achievement-image"><img src="./assets/u.png" alt="Projet 5"></div>
+        <div class="achievement-content"><h3>ecoThread</h3><p>Boutique de vêtements éco-responsables</p></div>
+      </div>
+      <div class="achievement-card">
+        <div class="achievement-image"><img src="./assets/g.png" alt="Projet 6"></div>
+        <div class="achievement-content"><h3>CabinArch</h3><p>Cabinet d'architecture haut de gamme</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact-section">
+      <h2 class="section-title">Me <span>Contacter</span></h2>
+      <div class="contact-cards">
+        <a href="https://wa.me/237676758023?text=Bonjour%20Elvis%20!%20Je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20services%20web%20%F0%9F%99%8F" target="_blank" class="contact-card whatsapp-card"><i class="fab fa-whatsapp"></i><br>WhatsApp</a>
+        <a href="https://www.facebook.com/photo.php?fbid=374670694960804&set=a.103732082054668&type=3&mibextid=rS40aB7S9Ucbxw6v" target="_blank" class="contact-card facebook-card"><i class="fab fa-facebook"></i><br>Facebook</a>
+        <a href="https://www.linkedin.com/in/elvis-tene-7a5674385?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="contact-card linkedin-card"><i class="fab fa-linkedin"></i><br>LinkedIn</a>
+        <a href="https://t.me/PetitTene?text=Bonjour%20Elvis%20!%20Je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20services%20web%20%F0%9F%99%8F" target="_blank" class="contact-card telegram-card"><i class="fab fa-telegram"></i><br>Telegram</a>
+        <a href="tel:+237676758023" class="contact-card"><i class="fas fa-phone-alt"></i><br>Appeler</a>
+      </div>
+    </div>
+  </section>
+    <footer>© 2026 <span>Elvis_Code</span> — Développeur Web</footer>
+
+<script>
+    // --- 1. SÉLECTION DES ÉLÉMENTS ---
+    const burger = document.getElementById('burger');
+    const navMenu = document.getElementById('nav-menu');
+    const themeToggle = document.getElementById('theme-toggle');
+    const body = document.body;
+    const themeIcon = themeToggle ? themeToggle.querySelector('i') : null;
+    const cursor = document.getElementById('cursor');
+    const ring = document.getElementById('cursorRing');
+
+    // --- 2. GESTION DU MENU BURGER (CORRIGÉ) ---
+    if(burger && navMenu) {
+        burger.onclick = (e) => {
+            e.stopPropagation(); 
+            navMenu.classList.toggle('active');
+            burger.classList.toggle('toggle');
+        };
+
+        // Fermer en cliquant sur un lien
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.onclick = () => {
+                navMenu.classList.remove('active');
+                burger.classList.remove('toggle');
+            };
+        });
+
+        // Fermer en cliquant n'importe où
+        document.addEventListener('click', (e) => {
+            if (!navMenu.contains(e.target) && !burger.contains(e.target)) {
+                navMenu.classList.remove('active');
+                burger.classList.remove('toggle');
+            }
+        });
+    }
+
+    // --- 3. GESTION DU MODE LIGHT (RÉPARÉ) ---
+    function applyTheme(theme) {
+        if (theme === 'light') {
+            body.classList.add('light-mode');
+            if(themeIcon) themeIcon.classList.replace('fa-moon', 'fa-sun');
+        } else {
+            body.classList.remove('light-mode');
+            if(themeIcon) themeIcon.classList.replace('fa-sun', 'fa-moon');
+        }
+    }
+
+    // Charger le thème sauvegardé au démarrage
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    applyTheme(savedTheme);
+
+    if (themeToggle) {
+        themeToggle.onclick = () => {
+            const isLight = body.classList.toggle('light-mode');
+            const newTheme = isLight ? 'light' : 'dark';
+            localStorage.setItem('theme', newTheme);
+            applyTheme(newTheme);
+        };
+    }
+
+    // --- 4. GESTION DU CURSEUR ---
+    document.onmousemove = (e) => {
+        if(cursor && ring) {
+            cursor.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+            ring.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+        }
+    }
+</script>
+</body>
+</html>
+</body>
+</html>
