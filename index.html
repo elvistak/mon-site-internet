@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elvis_Code |  Web Developer</title>
+  <link rel="icon" type="image/png" href="./assets/e.png">
+  <meta name="description" content="Elvis_Code — Développeur web professionnel à Bafoussam. Je crée des sites web modernes, rapides et sur-mesure." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- circuit background -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="circuit-bg">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0 200 H400 V400 H800 V200 H1440" stroke="#00b4ff" stroke-width="1"/>
+      <path d="M200 0 V300 H600 V600 H200 V900" stroke="#1e6bff" stroke-width="1"/>
+      <path d="M1200 0 V500 H900 V700 H1200 V900" stroke="#00b4ff" stroke-width="1"/>
+      <circle cx="400" cy="200" r="4" fill="#00b4ff"/>
+      <circle cx="800" cy="200" r="4" fill="#1e6bff"/>
+      <circle cx="600" cy="300" r="4" fill="#00b4ff"/>
+      <circle cx="900" cy="500" r="4" fill="#1e6bff"/>
+      <circle cx="200" cy="600" r="4" fill="#00b4ff"/>
+      <path d="M50 700 H300 V500 H700 V800 H1100 V600 H1440" stroke="#1a3a8f" stroke-width="1"/>
+    </svg>
+  </div>
+<!-- navbar -->
+  <nav id="navbar">
+    <a href="#home" class="nav-logo"><span>&lt;E/&gt;</span> Elvis_Code</a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#processus">Processus</a></li>
+      <li><a href="#realisations">Réalisations</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="https://wa.me/237676758023?text=Bonjour%20Elvis,%20je%20voudrais%20discuter%20d'un%20projet%20web." target="_blank" class="nav-cta">
+      <i class="fa-brands fa-whatsapp"></i> Me Contacter
+    </a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Basculer le thème">
+      <i class="fa-solid fa-sun" id="themeIcon"></i>
+    </button>
+    <button class="burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#processus" class="mobile-link">Processus</a></li>
+      <li><a href="#realisations" class="mobile-link">Réalisations</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+    <a href="https://wa.me/237676758023" target="_blank" class="btn-primary">
+      <i class="fa-brands fa-whatsapp"></i> WhatsApp
+    </a>
+  </div>
+<!-- hero section -->
+  <section class="hero" id="home">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge"><span class="dot"></span> Disponible pour des projets</div>
+        <h1>Je crée des<br><span class="line2">WEBSITES</span><br><span class="line3">qui font grandir</span><br>votre business.</h1>
+        <p class="hero-desc">Développeur web basé à Bafoussam, je transforme vos idées en sites web modernes, rapides et efficaces — du design au lancement.</p>
+        <div class="hero-actions">
+          <!-- <a href="https://wa.me/237676758023?text=Bonjour%20Elvis,%20je%20voudrais%20discuter%20d'un%20projet%20web." target="_blank" class="btn-primary">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp — 676 758 023
+          </a> -->
+          <a href="#services" class="btn-secondary">Voir mes services <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+             <img src="./assets/im.jpg" alt="elviscode" width="410px" height="405px" style="border-radius: 50%;" >
+          </div>
+        </div>
+      </div>
+  </section>
+<!-- stats -->
+  <div class="stats-strip">
+    <div class="stat reveal"><div class="stat-num">100%</div><div class="stat-label">Satisfaction client</div></div>
+    <div class="stat reveal"><div class="stat-num"><i class="fa-solid fa-bolt"></i></div><div class="stat-label">Réponses rapides</div></div>
+    <div class="stat reveal"><div class="stat-num">3-in-1</div><div class="stat-label">Design · Dev · Launch</div></div>
+    <div class="stat reveal"><div class="stat-num"><i class="fa-solid fa-location-dot"></i></div><div class="stat-label">Bafoussam, Cameroun</div></div>
+  </div>
+<!-- services -->
+  <section id="services">
+    <div class="section-header reveal">
+      <div class="section-tag">Ce que je fais</div>
+      <h2 class="section-title">Mes <span>Services</span></h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+        <div class="service-title">Design Personnalisé</div>
+        <div class="service-desc">Des designs uniques, modernes et adaptés à votre marque. Aucun template générique — chaque site est créé sur-mesure.</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+        <div class="service-title">Design Responsive</div>
+        <div class="service-desc">Votre site sera parfait sur tous les appareils — mobile, tablette, desktop. Aucun compromis sur l'expérience utilisateur.</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+        <div class="service-title">E-Commerce</div>
+        <div class="service-desc">Des boutiques en ligne puissantes qui transforment vos visiteurs en clients. Paiement, catalogue, gestion des commandes.</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+        <div class="service-title">Sites Vitrine</div>
+        <div class="service-desc">Présentez votre activité avec un site professionnel qui inspire confiance et attire de nouveaux clients.</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+        <div class="service-title">Maintenance & Support</div>
+        <div class="service-desc">Je reste disponible après le lancement pour toutes les mises à jour, corrections et améliorations de votre site.</div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+        <div class="service-title">Optimisation SEO</div>
+        <div class="service-desc">Votre site optimisé pour les moteurs de recherche afin d'attirer plus de visiteurs organiquement.</div>
+      </div>
+    </div>
+  </section>
+<!-- processus -->
+  <section id="processus" class="process-section">
+    <div class="section-header reveal" style="text-align:center;">
+      <div class="section-tag" style="justify-content:center;">Comment je travaille</div>
+      <h2 class="section-title">Mon <span>Processus</span></h2>
+    </div>
+    <div class="process-grid">
+      <div class="process-step reveal">
+        <div class="step-num"><i class="fa-solid fa-comments step-icon"></i></div>
+        <div class="step-title">01 — Discuter</div>
+        <div class="step-desc">On échange sur vos objectifs, vos besoins et votre audience cible pour définir la meilleure stratégie.</div>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num"><i class="fa-solid fa-pencil step-icon"></i></div>
+        <div class="step-title">02 — Designer</div>
+        <div class="step-desc">Je crée un design moderne qui représente parfaitement votre marque et séduit vos visiteurs.</div>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num"><i class="fa-solid fa-code step-icon"></i></div>
+        <div class="step-title">03 — Développer</div>
+        <div class="step-desc">Je code votre site avec un code propre, performant et des fonctionnalités robustes.</div>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num"><i class="fa-solid fa-rocket step-icon"></i></div>
+        <div class="step-title">04 — Lancer</div>
+        <div class="step-desc">Test, optimisation et mise en ligne. Votre site est prêt à conquérir le monde !</div>
+      </div>
+    </div>
+  </section>
+<!-- projets -->
+  <section id="realisations">
+    <div class="section-header reveal">
+      <div class="section-tag">Mon travail</div>
+      <h2 class="section-title">Mes <span>Réalisations</span></h2>
+      <p class="section-sub">Quelques projets que j'ai conçus et développés pour mes clients.</p>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-thumb">
+          <img src="assets/tech.png" alt="Boutique" class="project-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <div class="project-thumb-fallback" style="display:none"><i class="fa-solid fa-store project-thumb-icon"></i></div>
+          <!-- <span class="project-tag">E-Commerce</span> -->
+        </div>
+        <div class="project-body">
+          <div class="project-title">Boutique</div>
+          <div class="project-desc">TechShop</div>
+          <div class="project-tech">
+            <!-- <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span><span class="tech-tag">PHP</span> -->
+          </div>
+          <div class="project-actions">
+            <a href="https://elvis-techshop.netlify.app/" target="_blank" class="project-link">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Voir le site
+            </a>
+            <a href="https://wa.me/237676758023?text=Bonjour%20Elvis,%20je%20suis%20intéressé%20par%20un%20projet%20similaire%20à%20la%20Boutique%20Mode%20Africaine." target="_blank" class="project-link-ghost">
+              <i class="fa-brands fa-whatsapp"></i> Projet similaire
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-thumb">
+          <img src="assets/chalosse.png" alt="Restaurant Le Saveur" class="project-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <div class="project-thumb-fallback" style="display:none"><i class="fa-solid fa-utensils project-thumb-icon"></i></div>
+          <!-- <span class="project-tag">Site Vitrine</span> -->
+        </div>
+        <div class="project-body">
+          <div class="project-title">Restaurant</div>
+          <div class="project-desc">Restaurent La Chalosse</div>
+          <div class="project-tech">
+            <!-- <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span> -->
+          </div>
+          <div class="project-actions">
+            <a href="https://restaurent-chalosse.netlify.app/" target="_blank" class="project-link">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Voir le site
+            </a>
+            <a href="https://wa.me/237676758023?text=Bonjour%20Elvis,%20je%20suis%20intéressé%20par%20un%20projet%20similaire%20au%20Restaurant%20Le%20Saveur." target="_blank" class="project-link-ghost">
+              <i class="fa-brands fa-whatsapp"></i> Projet similaire
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-thumb">
+          <img src="assets/elvisdesign.png" alt="Infographie Service" class="project-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <div class="project-thumb-fallback" style="display:none"><i class="fa-solid fa-graduation-cap project-thumb-icon"></i></div>
+          <span class="project-tag"></span>
+        </div>
+        <div class="project-body">
+          <div class="project-title">Infographie Service</div>
+          <div class="project-desc">Tene Elvis Design</div>
+          <div class="project-tech">
+            <!-- <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span><span class="tech-tag">MySQL</span> -->
+          </div>
+          <div class="project-actions">
+            <a href="https://elvis-design.netlify.app/" target="_blank" class="project-link">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Voir le site
+            </a>
+            <a href="https://wa.me/237676758023?text=Bonjour%20Elvis,%20je%20suis%20intéressé%20par%20un%20projet%20similaire%20à%20la%20Plateforme%20Scolaire." target="_blank" class="project-link-ghost">
+              <i class="fa-brands fa-whatsapp"></i> Projet similaire
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-thumb">
+          <img src="assets/terre.png" alt="Cabinet Immobilier" class="project-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <div class="project-thumb-fallback" style="display:none"><i class="fa-solid fa-building project-thumb-icon"></i></div>
+          <!-- <span class="project-tag">Site Vitrine</span> -->
+        </div>
+        <div class="project-body">
+          <div class="project-title">Immobilier</div>
+          <div class="project-desc">La Terre Promise</div>
+          <div class="project-tech">
+            <!-- <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span><span class="tech-tag">PHP</span> -->
+          </div>
+          <div class="project-actions">
+            <a href="https://laterrepromise-elvis.netlify.app/" target="_blank" class="project-link">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Voir le site
+            </a>
+            <a href="https://wa.me/237676758023?text=Bonjour%20Elvis,%20je%20suis%20intéressé%20par%20un%20projet%20similaire%20au%20Cabinet%20Immobilier." target="_blank" class="project-link-ghost">
+              <i class="fa-brands fa-whatsapp"></i> Projet similaire
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-thumb">
+          <img src="assets/cat1.png" alt="cat" class="project-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <div class="project-thumb-fallback" style="display:none"><i class="fa-solid fa-hospital project-thumb-icon"></i></div>
+          <!-- <span class="project-tag">Application Web</span> -->
+        </div>
+        <div class="project-body">
+          <div class="project-title">Catalogue</div>
+          <div class="project-desc">Tene@Elvis avec glide</div>
+          <div class="project-tech">
+            <!-- <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span> -->
+          </div>
+          <div class="project-actions">
+            <a href="https://teneelvis-n5bn.glide.page/dl/home" target="_blank" class="project-link">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Voir le site
+            </a>
+            <a href="https://wa.me/237676758023?text=Bonjour%20Elvis,%20je%20suis%20intéressé%20par%20un%20projet%20similaire%20à%20la%20Clinique%20Médicale." target="_blank" class="project-link-ghost">
+              <i class="fa-brands fa-whatsapp"></i> Projet similaire
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-thumb">
+          <img src="assets/cat2.png" alt="cat2" class="project-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+          <div class="project-thumb-fallback" style="display:none"><i class="fa-solid fa-camera project-thumb-icon"></i></div>
+          <!-- <span class="project-tag">Portfolio</span> -->
+        </div>
+        <div class="project-body">
+          <div class="project-title">Catalogue 2</div>
+          <div class="project-desc">Petite Galerie avec glide</div>
+          <div class="project-tech">
+            <!-- <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span> -->
+          </div>
+          <div class="project-actions">
+            <a href="https://teneelvis-n5bn.glide.page/dl/home" target="_blank" class="project-link">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Voir le site
+            </a>
+            <a href="https://wa.me/237676758023?text=Bonjour%20Elvis,%20je%20suis%20intéressé%20par%20un%20projet%20similaire%20au%20Portfolio%20Photographe." target="_blank" class="project-link-ghost">
+              <i class="fa-brands fa-whatsapp"></i> Projet similaire
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-banner reveal">
+    <h2>Prêt à construire quelque chose<br><span>d'incroyable</span> ensemble ?</h2>
+    <p><i class="fa-solid fa-check"></i> Réponses rapides &nbsp;&bull;&nbsp; <i class="fa-solid fa-check"></i> Service fiable &nbsp;&bull;&nbsp; <i class="fa-solid fa-check"></i> Satisfaction garantie</p>
+    <!-- <a href="https://wa.me/237676758023?text=Bonjour%20Elvis,%20je%20voudrais%20discuter%20d'un%20projet%20web." target="_blank" class="btn-primary btn-large">
+      <i class="fa-brands fa-whatsapp"></i> Contactez-moi sur WhatsApp
+    </a> -->
+  </div>
+<!-- contact -->
+  <section id="contact">
+    <div class="contact-wrapper">
+      <div class="contact-left">
+        <div class="section-header reveal">
+          <div class="section-tag">Parlons de votre projet</div>
+          <h2 class="section-title">Me <span>Contacter</span></h2>
+          <p class="section-sub">Disponible 7j/7 — réponse rapide garantie.</p>
+        </div>
+        <div class="contact-cards reveal">
+          <a href="https://wa.me/237676758023?text=Bonjour%20Elvis,%20je%20voudrais%20discuter%20d'un%20projet%20web." target="_blank" class="contact-card whatsapp-card">
+            <div class="card-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <div class="card-info"><div class="card-label">WhatsApp</div><div class="card-value">676 758 023</div></div>
+            <i class="fa-solid fa-arrow-right card-arrow"></i>
+          </a>
+          <a href="tel:+237676758023" class="contact-card">
+            <div class="card-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="card-info"><div class="card-label">Téléphone</div><div class="card-value">676 758 023</div></div>
+            <i class="fa-solid fa-arrow-right card-arrow"></i>
+          </a>
+          <a href="mailto:elviscodecm@gmail.com" class="contact-card">
+            <div class="card-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="card-info"><div class="card-label">Email</div><div class="card-value">elviscodecm@gmail.com</div></div>
+            <i class="fa-solid fa-arrow-right card-arrow"></i>
+          </a>
+          <div class="contact-card no-hover">
+            <div class="card-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="card-info"><div class="card-label">Localisation</div><div class="card-value">Bafoussam, Cameroun</div></div>
+            <i class="fa-solid fa-flag card-arrow"></i>
+          </div>
+        </div>
+      </div>
+<!-- contact -->
+      <div class="contact-form-wrap reveal">
+        <div class="form-title"><i class="fa-solid fa-paper-plane" style="color:var(--neon);margin-right:.5rem;"></i>Envoyer un message</div>
+        <p class="form-sub">Décrivez votre projet et je vous réponds dans les plus brefs délais.</p>
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name"><i class="fa-solid fa-user"></i> Nom complet</label>
+              <input type="text" id="name" name="name" placeholder="Votre nom" required />
+            </div>
+            <div class="form-group">
+              <label for="email"><i class="fa-solid fa-envelope"></i> Email</label>
+              <input type="email" id="email" name="email" placeholder="votre@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject"><i class="fa-solid fa-tag"></i> Type de projet</label>
+            <select id="subject" name="subject" required>
+              <option value="" disabled selected>Choisissez un type de projet</option>
+              <option value="Site Vitrine — Elvis_Code">Site Vitrine</option>
+              <option value="E-Commerce — Elvis_Code">Boutique E-Commerce</option>
+              <option value="Application Web — Elvis_Code">Application Web</option>
+              <option value="Refonte de site — Elvis_Code">Refonte de site existant</option>
+              <option value="SEO & Maintenance — Elvis_Code">SEO & Maintenance</option>
+              <option value="Autre — Elvis_Code">Autre</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message"><i class="fa-solid fa-message"></i> Votre message</label>
+            <textarea id="message" name="message" placeholder="Décrivez votre projet, vos objectifs, votre budget approximatif..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary form-submit">
+            <i class="fa-solid fa-paper-plane"></i> Envoyer le message
+          </button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <i class="fa-solid fa-circle-check"></i> Message envoyé ! Je vous réponds très bientôt.
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo"><span>&lt;E/&gt;</span> Elvis_Code</a>
+        <p>Développeur web passionné basé à Bafoussam, Cameroun. Je crée des sites web modernes qui aident votre business à grandir en ligne.</p>
+        <div class="footer-social">
+          <a href="https://wa.me/237676758023" target="_blank" class="social-btn" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.facebook.com/elvis.tene586249" class="social-btn" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://t.me/PetitTene?text=Bonjour%20Elvis%20!%20Je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20services%20web%20%F0%9F%99%8F" class="social-btn" title="telegram"><i  class="fa-brands fa-telegram"></i></a>
+          <a href="https://www.linkedin.com/in/elvis-tene-7a5674385?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="social-btn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/elvistak" class="social-btn" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home"><i class="fa-solid fa-house"></i> Accueil</a></li>
+          <li><a href="#services"><i class="fa-solid fa-gear"></i> Services</a></li>
+          <li><a href="#processus"><i class="fa-solid fa-diagram-project"></i> Processus</a></li>
+          <li><a href="#realisations"><i class="fa-solid fa-folder-open"></i> Réalisations</a></li>
+          <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Direct</h4>
+        <a href="https://wa.me/237676758023" target="_blank" class="footer-contact-item"><i class="fa-brands fa-whatsapp"></i> 676 758 023</a>
+        <a href="tel:+237676758023" class="footer-contact-item"><i class="fa-solid fa-phone"></i> 676 758 023</a>
+        <a href="mailto:elviscodecm@gmail.com" class="footer-contact-item"><i class="fa-solid fa-envelope"></i> elviscodecm@gmail.com</a>
+        <div class="footer-contact-item"><i class="fa-solid fa-location-dot"></i> Bafoussam, Cameroun</div>
+        <div class="footer-contact-item" style="margin-top:.5rem;">
+          <i class="fa-solid fa-circle" style="color:var(--success);font-size:.6rem;"></i>
+          <span style="color:var(--success);font-size:.82rem;font-weight:600;">Disponible maintenant</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 <span>Elvis_Code</span> &mdash; Tous droits réservés</p>
+      <p class="footer-tagline">&lt; Clean Code. Smart Solutions. <span>Real Results.</span> /&gt;</p>
+      <p style="color:var(--gray);font-size:.8rem;">Fait avec <i class="fa-solid fa-heart" style="color:#e25555;"></i> à Bafoussam</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
